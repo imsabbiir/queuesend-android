@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Stacked queue lines -->
+    <path
+        android:fillColor="#B2DFDB"
+        android:pathData="M28,36h26c2.2,0 4,1.8 4,4s-1.8,4 -4,4H28c-2.2,0 -4,-1.8 -4,-4s1.8,-4 4,-4z" />
+    <path
+        android:fillColor="#C5CAE9"
+        android:pathData="M28,50h18c2.2,0 4,1.8 4,4s-1.8,4 -4,4H28c-2.2,0 -4,-1.8 -4,-4s1.8,-4 4,-4z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M28,64h22c2.2,0 4,1.8 4,4s-1.8,4 -4,4H28c-2.2,0 -4,-1.8 -4,-4s1.8,-4 4,-4z" />
+    <!-- Send paper plane -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M56,34 L86,54 L56,74 L63,54 Z" />
+</vector>
